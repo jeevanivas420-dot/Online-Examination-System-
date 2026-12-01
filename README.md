@@ -1,7 +1,7 @@
 # Online-Examination-System
-# Reg No:
-# Name:
-# Date:
+# Reg No : 212225040148
+# Name : JEEVA NIVAS M
+# Date : 01/12/26
 
 
 # AIM:
@@ -38,6 +38,7 @@ Specifying the context and requirements of a system
 → Modeling the basic flow of events in a sina use case.
 
 
+<img width="1375" height="891" alt="Screenshot 2026-08-30 221133" src="https://github.com/user-attachments/assets/e7b752b9-482b-4c49-9d5b-4be26f8b95d3" />
 
 
 
@@ -46,27 +47,7 @@ Specifying the context and requirements of a system
 # CLASS DIAGRAM
 
 The Unified Modeling Language (UML) can help you model systems in various ways. One of the more popular types in UML is the class diagram. Popular
-
 among software engineers to document software architecture, class diagrams are a type of structure diagram because they describe what must be present in the system being modeled. No matter your level of familiarity with UML or class diagrams, our UML software is designed to be simple and easy to use.
-
-Class diagrams offer a number of bend is for any organization. Use UML class diagrams to:
-
-Better understand the general overview of the schematics of an application.
-
-Visually express any specific needs of a system and disseminate that information throughout the business.
-
-Create detailed charts that…
-
-
-
-# COMMUNICTION DIAGRAM:
-
-A communication diagram offers the same information as a sequence diagram, but while a sequence diagram emphasizes the time and order of events, a communication diagram emphasizes the messages exchanged between objects in an application. Sequence diagrams can fall short of offering the "big picture."
-
-Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
-
-
-
 
 # PACKAGE DIAGRAM:
 
@@ -78,6 +59,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="1337" height="822" alt="Screenshot 2026-08-30 221310" src="https://github.com/user-attachments/assets/85e2ab00-ef00-4eee-92dd-808f33192c45" />
 
 
 
@@ -96,6 +78,7 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
+<img width="707" height="907" alt="Screenshot 2026-08-30 221801" src="https://github.com/user-attachments/assets/a852813b-6393-457f-ab1e-7185f3cfab12" />
 
 
 
@@ -104,6 +87,7 @@ Describe the steps performed in a UML use case.
 A sequence diagram is a type of intera jon diagram because it describes how- and in what order a group of objects works together. These diagrams are used by software developers and business professionals to understand requirements for
 
 a new system or to document an existing process. Sequence diagrams are sometimes known as event diagrams or event scenarios.
+<img width="1371" height="888" alt="Screenshot 2026-08-30 222528" src="https://github.com/user-attachments/assets/c0edfdfc-d579-4cb4-91fc-d2fa9271e076" />
 
 
 # BENEFITS OF SEQUENCE DIAGRAM
@@ -124,4 +108,3 @@ Plan and understand the detailed functionality of an existing or future scenario
 # RESULT
 
 Thus the project to develop Online Examination system was developed using Star UML Software is done successfully.
-
